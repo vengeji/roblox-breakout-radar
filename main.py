@@ -16,4 +16,4 @@ for name in os.listdir("/input"):
             t = sum((2 * j - m + 1) * x for j, x in enumerate(y)) / (m * m * m + 240)
             best.append((11500 - 800 * w - v / 8 - 1.5 * p - math.exp(sum(y) / m + t * (2.6 * m + 50 * (1 + q)) + 1.3 * (q + q / m / m - (max(d) > 1.4 * p + 9) - (d[0] > 1400)) + 3 * (w - 1) * (1 + 2 / m)), i))
     best.sort()
-    json.dump([i for x, i in best[:10] if x < 0 or x == best[0][0]], open("/output/" + name[:-2] + "out", "w"))
+    json.dump([i for x, i in best[:10] if x < 0], open("/output/" + name[:-2] + "out", "w"))
